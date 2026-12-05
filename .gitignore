@@ -39,3 +39,6 @@ go.work.sum
 /.atomcode/artifacts/
 /.atomcode/.setup.lock
 /.atomcode/capability-notices.json
+
+# Added by goreleaser init:
+dist/
