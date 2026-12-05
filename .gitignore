@@ -32,3 +32,10 @@ go.work.sum
 # Editor/IDE
 # .idea/
 # .vscode/
+
+# AtomCode
+
+/.atomcode/local/
+/.atomcode/artifacts/
+/.atomcode/.setup.lock
+/.atomcode/capability-notices.json
